@@ -1,0 +1,4 @@
+- Text message authentication 
+- Add style to application 
+- Lo-fi wireframe prototype 
+- Hi-fi wireframe prototype
