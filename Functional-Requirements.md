@@ -4,3 +4,4 @@
 - [x] Add exercise to workout
 - [ ] Workout exercise weight tracking
 - [ ] Reorder workout exercises
+- [ ] Alphabetically order exercises
