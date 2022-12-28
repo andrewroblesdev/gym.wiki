@@ -1,8 +1,11 @@
-- [ ] SMS auth
-- [x] Create exercise
-- [x] Create workout
-- [x] Add exercise to workout
-- [ ] Remove exercise from workout
-- [ ] Workout exercise weight tracking
-- [ ] Reorder workout exercises
-- [ ] Alphabetically order exercises
+- SMS auth
+- Create exercise
+- Create workout
+- Rename exercise 
+- Rename workout 
+- Add exercise to workout
+- Remove exercise from workout
+- Workout exercise weight tracking
+- Reorder workout exercises
+- Alphabetically order exercises
+
