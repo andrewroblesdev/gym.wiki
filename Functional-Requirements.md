@@ -5,6 +5,6 @@
 - [x] Rename workout 
 - [x] Add/remove exercise from workout
 - [x] Workout exercise weight tracking
-- [x] Reorder workout exercises
-- [ ] Alphabetically order exercises
+- [ ] Reorder workout exercises
+- [x] Alphabetically order exercises
 
